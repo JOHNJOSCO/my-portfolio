@@ -6,15 +6,15 @@ body{
     font-family:Poppins,sans-serif;
 }
 
-.navbar{
+ .navbar{
     position:fixed;
     top:25px;
     left:50%;
     transform:translateX(-50%);
     z-index:1000;
-}
+} 
 
-.navbar ul{
+ .navbar ul{
     display:flex;
     gap:35px;
     list-style:none;
@@ -28,7 +28,7 @@ body{
     border:1px solid rgba(255,255,255,.08);
 
     backdrop-filter:blur(12px);
-}
+} 
 
 .navbar a{
     text-decoration:none;
@@ -752,20 +752,34 @@ body{
 }
 }
 
+/*========== MOBILE NAVBAR ==========*/
+@media (max-width:768px){
+    .navbar{
+        position: fixed;
+        top: 10px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 92%;          /* Keep it inside the screen */
+        max-width: 380px;    /* Prevent it from becoming too wide */
+    }
 
+    .navbar ul{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 5px;
+        padding: 12px 15px;
+        border-radius: 40px;
+        width: 100%;
+        box-sizing: border-box;
+    }
 
+    .navbar a{
+        font-size: 13px;
+        font-weight: 500;
+    }
 
-
-
-
-
-
-
-
-
-
-
-
+}
 
 
 
